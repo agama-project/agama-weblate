@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-10 09:46+0000\n"
-"PO-Revision-Date: 2026-12-01 20:13+0000\n"
+"PO-Revision-Date: 2026-12-01 22:13+0000\n"
 "Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
 "Language-Team: Finnish <https://l10n.opensuse.org/projects/agama/agama-web-"
 "sle-16/fi/>\n"
@@ -1303,7 +1303,7 @@ msgstr "%s -logo"
 #: src/components/product/ProductSelectionPage.tsx:139
 #, javascript-format
 msgid "I have read and accept the [license] for %s"
-msgstr "Olen lukenut ja hyväksyn [lisenssin] tuotteelle %s"
+msgstr "Olen lukenut ja hyväksyn [käyttöoikeussopimuksen] tuotteelle %s"
 
 #: src/components/product/ProductSelectionPage.tsx:150
 msgid "Select a product"
@@ -1413,11 +1413,11 @@ msgstr "Myöntäjä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:85
 msgid "Issue date"
-msgstr "Myöntämispäivä"
+msgstr "Myöntämispäivämäärä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:86
 msgid "Expiration date"
-msgstr "Vanhentumispäivä"
+msgstr "Vanhentumispäivämäärä"
 
 #: src/components/questions/RegistrationCertificateQuestion.tsx:87
 msgid "SHA1 fingerprint"
@@ -1433,7 +1433,7 @@ msgstr "Tukemattomia AutoYaST-elementtejä"
 
 #: src/components/questions/UnsupportedAutoYaST.tsx:83
 msgid "Some of the elements in your AutoYaST profile are not supported."
-msgstr "Jotkut AutoYaST-profiilisi osat eivät ole tuettuja."
+msgstr "Jotkin AutoYaST-profiilisi osat eivät ole tuettuja."
 
 #. TRANSLATORS: %s is replaced by the quantity of not implemented elements
 #: src/components/questions/UnsupportedAutoYaST.tsx:89
@@ -1900,7 +1900,7 @@ msgstr "Muuta käynnistysvalintoja"
 
 #: src/components/storage/ConfigEditorMenu.tsx:77
 msgid "Start from scratch with the default configuration"
-msgstr "Lähde liikkeelle tyhjältä pöydältä oletusetuksilla"
+msgstr "Aloita alusta oletusasetuksilla"
 
 #: src/components/storage/ConfigEditorMenu.tsx:79
 msgid "Reset to defaults"
@@ -1933,7 +1933,7 @@ msgstr "Määritä DASD"
 
 #: src/components/storage/ConfigEditorMenu.tsx:110
 msgid "Update available disks and activate crypt devices"
-msgstr "Päivitä saatavilla olevat levyt ja aktivoi salatut laitteet"
+msgstr "Päivitä käytettävissä olevat levyt ja aktivoi salatut laitteet"
 
 #: src/components/storage/ConfigEditorMenu.tsx:112
 msgid "Rescan devices"
@@ -2751,7 +2751,7 @@ msgid ""
 "It is not possible to install the system with the current configuration. "
 "Adjust the settings below."
 msgstr ""
-"Järjestelmää ei voi asentaa nykyisillä asetuksilla. Muuta alla olevia "
+"Järjestelmää ei voi asentaa nykyisillä määrityksillä. Muuta alla olevia "
 "asetuksia."
 
 #. TRANSLATORS: %s is a list of formatted mount points with a partition size like
@@ -2759,14 +2759,15 @@ msgstr ""
 #: src/components/storage/ProposalFailedInfo.tsx:67
 #, javascript-format
 msgid "It is not possible to allocate space for the boot partition and for %s."
-msgstr "Käynnistysosiolle ja kohteelle %s ei ole mahdollista varata tilaa."
+msgstr ""
+"Käynnistysosiolle ja liitospisteelle %s ei ole mahdollista varata tilaa."
 
 #. TRANSLATORS: %s is a list of formatted mount points with a partition size like
 #. '"/" (at least 10 GiB), "/var" (20 GiB) and "swap" (2 GiB)'
 #: src/components/storage/ProposalFailedInfo.tsx:70
 #, javascript-format
 msgid "It is not possible to allocate space for %s."
-msgstr "Kohteelle %s ei ole mahdollista varata tilaa."
+msgstr "Liitospisteelle %s ei ole mahdollista varata tilaa."
 
 #: src/components/storage/ProposalFailedInfo.tsx:75
 msgid ""
@@ -2795,7 +2796,7 @@ msgid ""
 "You may want to discard those settings and start from scratch with a simple "
 "configuration."
 msgstr ""
-"Saatat haluta hylätä nykyiset asetukset ja aloittaa alusta yksinkertaisilla "
+"Saatat haluta hylätä nuo asetukset ja aloittaa alusta yksinkertaisilla "
 "asetuksilla."
 
 #: src/components/storage/ProposalPage.tsx:95
@@ -2819,16 +2820,16 @@ msgid ""
 "You may want to discard the current settings and start from scratch with a "
 "simple configuration."
 msgstr ""
-"Saatat haluta hylätä nykyiset asetukset ja aloittaa tyhjältä pöydältä "
-"yksinkertaisilla asetuksilla."
+"Saatat haluta hylätä nykyiset asetukset ja aloittaa alusta yksinkertaisilla "
+"asetuksilla."
 
 #: src/components/storage/ProposalPage.tsx:135
 msgid ""
 "There are not disks available for the installation. You may need to "
 "configure some device."
 msgstr ""
-"Asennukseen ei ole käytettävissä levyjä. Jonkin laitteen asetukset tulee "
-"tehdä."
+"Asennukseen ei ole käytettävissä levyjä. Saatat joutua määrittämään jonkin "
+"laitteen asetukset."
 
 #: src/components/storage/ProposalPage.tsx:140
 #: src/components/storage/dasd/DASDTable.tsx:306
@@ -2852,7 +2853,7 @@ msgid ""
 "Structure of the new system, including disks to use and additional devices "
 "like LVM volume groups."
 msgstr ""
-"Uuden järjestelmän rakenne, mukaan lukien käytettävät levyt ja lisälaitteet "
+"Uuden järjestelmän rakenne, mukaan lukien käytettävät levyt ja lisälaitteet, "
 "kuten LVM-taltioryhmät."
 
 #: src/components/storage/ProposalPage.tsx:262
@@ -2861,7 +2862,7 @@ msgstr "Ladataan tietoja uudelleen, odota..."
 
 #: src/components/storage/ProposalResultSection.tsx:39
 msgid "Waiting for information about storage configuration"
-msgstr "Odotetaan tietoja tallennustilan asetuksista"
+msgstr "Odotetaan tietoja tallennustilan määrityksistä"
 
 #: src/components/storage/ProposalResultSection.tsx:64
 #, javascript-format
@@ -3110,7 +3111,7 @@ msgstr "Uusi järjestelmä käyttää tätä laitetta."
 #: src/components/storage/SpaceActionsTable.tsx:78
 #, javascript-format
 msgid "The device will be mounted at %s."
-msgstr "Laite tullaan liittämään liitospisteeseen %s."
+msgstr "Laite liitetään liitospisteeseen %s."
 
 #: src/components/storage/SpaceActionsTable.tsx:84
 #, javascript-format
@@ -3185,8 +3186,8 @@ msgid ""
 "You can proceed to install with the current settings or you may want to "
 "discard the configuration and start from scratch with a simple one."
 msgstr ""
-"Voit jatkaa asennusta nykyisillä asetuksilla, tai voit hylätä asetukset ja "
-"aloittaa alusta yksinkertaisilla asetuksilla."
+"Voit jatkaa asennusta nykyisillä asetuksilla, tai saatat haluta hylätä "
+"määritykset ja aloittaa alusta yksinkertaisilla asetuksilla."
 
 #: src/components/storage/UnusedMenu.tsx:46
 msgid "Not configured yet"
