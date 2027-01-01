@@ -8,10 +8,10 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-30 10:59+0000\n"
-"PO-Revision-Date: 2026-12-25 23:14+0000\n"
+"PO-Revision-Date: 2027-01-01 13:14+0000\n"
 "Last-Translator: Ettore Atalan <atalanttore@googlemail.com>\n"
-"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/de/"
-">\n"
+"Language-Team: German <https://l10n.opensuse.org/projects/agama/agama-web/"
+"de/>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -6468,9 +6468,9 @@ msgstr "%1$s wird als Partition unter %2$s erstellt"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a partition or a disk (e.g. "sda2", "sdb").
 #: src/components/storage/shared/form/mount-point-holder.ts:79
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "%1$s is already assigned to %2$s"
-msgstr "%s ist bereits ausgewählt."
+msgstr "%1$s ist bereits %2$s zugewiesen"
 
 #. TRANSLATORS: %1$s is a mount point, %2$s a volume group (e.g. "system").
 #: src/components/storage/shared/form/mount-point-holder.ts:87
@@ -6506,9 +6506,8 @@ msgstr "Gültigen Einhängepunkt auswählen oder eingeben"
 
 #. TRANSLATORS: said of a mount point.
 #: src/components/storage/shared/form/validation-helpers.ts:78
-#, fuzzy
 msgid "Already assigned to another device"
-msgstr "Alle verfügbaren Geräte werden bereits verwendet"
+msgstr "Ist bereits einem anderen Gerät zugewiesen"
 
 #: src/components/storage/shared/form/validation-helpers.ts:96
 msgid "Invalid label format"
@@ -6533,19 +6532,19 @@ msgstr "Die konfigurierten LVM-Gruppen bleiben bei %s"
 #. TRANSLATORS: %1$s is the name of the disk, such as "sda" and %2$s the name of the volume
 #. group
 #: src/components/storage/shared/use-retarget.tsx:105
-#, fuzzy, javascript-format
+#, javascript-format
 msgid ""
 "%1$s will still contain the LVM group %2$s and any partition needed to boot"
 msgstr ""
-"%1$s wird weiterhin die LVM-Gruppe ‚%2$s‘ und alle zum Booten benötigten "
-"Partitionen enthalten"
+"%1$s enthält weiterhin die LVM-Gruppe %2$s sowie alle zum Booten "
+"erforderlichen Partitionen"
 
 #. TRANSLATORS: %1$s is the name of the volume group and %2$s the name of the disk such as
 #. "sda"
 #: src/components/storage/shared/use-retarget.tsx:114
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "The LVM group %1$s will remain at %2$s"
-msgstr "Die LVM-Gruppe ‚%1$s‘ wird bei %2$s bleiben"
+msgstr "Die LVM-Gruppe %1$s bleibt bei %2$s"
 
 #. TRANSLATORS: %s is the name of the disk, such as "sda"
 #: src/components/storage/shared/use-retarget.tsx:122
@@ -6559,47 +6558,44 @@ msgstr "Zum Booten benötigte Partitionen werden ebenfalls angepasst"
 
 #. TRANSLATORS: %s is a formatted mount point like '"/home"'
 #: src/components/storage/shared/use-retarget.tsx:138
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to format as %s"
-msgstr "Zu formatierenden Gerät als %s ändern"
+msgstr "Wählen Sie ein anderes Gerät aus, das als %s formatiert werden soll"
 
 #: src/components/storage/shared/use-retarget.tsx:147
-#, fuzzy
 msgid "Choose a different device to configure"
-msgstr "Das Gerät ändern, das konfiguriert werden soll"
+msgstr "Wählen Sie ein anderes Gerät zum Konfigurieren aus"
 
 #: src/components/storage/shared/use-retarget.tsx:151
-#, fuzzy
 msgid "Choose a different device to install the system"
-msgstr "Das Gerät ändern, auf dem das System installiert werden soll"
+msgstr ""
+"Wählen Sie ein anderes Gerät aus, auf dem das System installiert werden soll"
 
 #. TRANSLATORS: %s is a list of formatted mount points like '"/", "/var" and "swap"'
 #: src/components/storage/shared/use-retarget.tsx:156
-#, fuzzy, javascript-format
+#, javascript-format
 msgid "Choose a different device to create %s"
-msgstr "Gerät zum Erstellen von %s ändern"
+msgstr "Wählen Sie ein anderes Gerät aus, um %s zu erstellen"
 
 #: src/components/storage/shared/use-retarget.tsx:202
 msgid "Volume groups cannot be formatted"
 msgstr "Volume-Gruppen können nicht formatiert werden"
 
 #: src/components/storage/storage-page/Consequences.tsx:45
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with potential data "
 "loss"
 msgstr ""
-"Die Verbindung wird nur während der Installation verwendet und ist im "
-"installierten System nicht verfügbar."
+"Die Konfiguration wird während der Installation übernommen, wobei es zu "
+"Datenverlusten kommen kann"
 
 #: src/components/storage/storage-page/Consequences.tsx:46
-#, fuzzy
 msgid ""
 "The configuration will be applied during installation with no expected data "
 "loss"
 msgstr ""
-"Die Verbindung wird nur während der Installation verwendet und ist im "
-"installierten System nicht verfügbar."
+"Die Konfiguration wird während der Installation übernommen, wobei kein "
+"Datenverlust zu erwarten ist"
 
 #. TRANSLATORS: opens the planned storage changes in a dialog. Keep
 #. the ellipsis: it says the button opens a dialog.
@@ -6619,15 +6615,13 @@ msgstr " (aktualisiert)"
 #. starts.
 #: src/components/storage/storage-page/Consequences.tsx:89
 #: src/components/storage/storage-page/UnsupportedConfigMessage.tsx:57
-#, fuzzy
 msgid "Planned storage changes"
-msgstr "Nicht gespeicherte Änderungen"
+msgstr "Geplante Änderungen an der Speicherung"
 
 #. TRANSLATORS: adds more disks to the installation
 #: src/components/storage/storage-page/GlobalActions.tsx:37
-#, fuzzy
 msgid "Add more devices"
-msgstr "Weitere Geräte"
+msgstr "Weitere Geräte hinzufügen"
 
 #: src/components/storage/storage-page/InvalidConfigMessage.tsx:55
 msgid "Invalid storage settings"
